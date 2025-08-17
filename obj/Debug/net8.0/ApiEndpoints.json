@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "eco_back.Controllers.TitularesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Titulares",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eco_back.Controllers.TitularesController",
+    "Method": "Create",
+    "RelativePath": "api/Titulares",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "titular",
+        "Type": "eco_back.Models.Titular",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eco_back.Controllers.TitularesController",
+    "Method": "GetByCpf",
+    "RelativePath": "api/Titulares/{cpf}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cpf",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eco_back.Controllers.TitularesController",
+    "Method": "Update",
+    "RelativePath": "api/Titulares/{cpf}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cpf",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "titular",
+        "Type": "eco_back.Models.Titular",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "eco_back.Controllers.TitularesController",
+    "Method": "Delete",
+    "RelativePath": "api/Titulares/{cpf}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cpf",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
